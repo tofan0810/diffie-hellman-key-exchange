@@ -1,0 +1,28 @@
+NỘI DUNG:
+
+Nội dung đồ án: Xem file Lab01.pdf
+
+Tài liệu tham khảo: Các bạn có thể dụng thư viên trong file prng_sample.zip để tự xây dựng toán tử số lớn (uint512_t, uint1024_t).
+
+Mọi thắc mắc vui lòng gửi về email sau: dientran0901@gmail.com 
+
+Lab01.pdf Lab01.pdf2 November 2026, 10:08 PM
+prng_sample.zip prng_sample.zip2 November 2026, 10:08 PM
+
+
+LƯU Ý ĐỒ ÁN 1:
+1. Số lớn (eg, 512 bit, 1024 bit, 2048 bit)
+2. Sinh ra 1 số nguyên tố lớn:
++Sinh được 1 số lớn
++Kiểm tra số nguyên tố (Miller-Robin)
+->Số p phải là số nguyên tố an toàn (<=> p prime và p-1/2 prime)
+3.Các phép toán modulo:
+AddMod (x,y,p) //compute (x+y)%p
+MultMod(x,y,p) //compute(x*y)%p
+ExpMod(x,y,p) //compute(x^y %p)
+4.Sinh khóa bí mật:
++Sinh 1 số ngẫu nhiên a 
++tính khóa bí mật k = g^a
+
+
+**NOTE: g=2 là được
