@@ -1,28 +1,58 @@
-NỘI DUNG:
+Yêu cầu:
+1. Số lớn (eg. 512bit, 1024bit, 2048bit)
+2. 
+	2.1. Sinh được một số lớn
+	2.2. Kiểm tra số nguyên tố (Giải thích cách hiểu về giải thuật do sử dụng hàm Miller-Robin) => có phải là số nguyên tố an toàn không (p prime, (p -1) / 2 prime)
 
-Nội dung đồ án: Xem file Lab01.pdf
+3. Các phép tón modulo
+	AddMod (x,y,p) //compute(x + y) % p
+	MultMod (x,y,p) //compute (xy) % p
+	ExpMod (x,y,p) //compute x^y % p
+4. Sinh khóa bí mật 
+	4.1. Sinh 1 số ngẫu nhiên a (a cần được giấu đi)
+	4.2. tính secret key = g ^ a (NOTE đồ án này sử dung g = 2)
+---
+1. 
+số lớn (kiểu dữ liệu: unsigned integer) (support = có các kiểu dữ liệu ?? uint64_t, uint32_t, uint16_t, uint128_t )
+Struct uint512_t {
+	uint64_t digits[8];
+}
 
-Tài liệu tham khảo: Các bạn có thể dụng thư viên trong file prng_sample.zip để tự xây dựng toán tử số lớn (uint512_t, uint1024_t).
+implement: +, -, ==, <, >, >=, <=
 
-Mọi thắc mắc vui lòng gửi về email sau: dientran0901@gmail.com 
+2. 
+seed = getrandom(); //seed = "seed"
+randomnumber = XOF(seed) //extendible output function (block cipher)
+next_64_number = sử dung hàm digit[i] ở trên để sinh ra số ngẫu nhiên
+next_32_number = sử dung hàm digit[i] ở trên để sinh ra số ngẫu nhiên
+next_16_number = sử dung hàm digit[i] ở trên để sinh ra số ngẫu nhiên
 
-Lab01.pdf Lab01.pdf2 November 2026, 10:08 PM
-prng_sample.zip prng_sample.zip2 November 2026, 10:08 PM
+3.
+Kiểm tra số nguyên tố an toàn: 
+b1: sinh số nguyên tố q prime
+b2: p = zq + 1 (kiểm tra p có nguyên tố k)
+
+x,y,p: n_bit; không tràn
+
+Hàm psesudo 
+AddMod (x,y,p):
+	x = x % p 	//x < p |
+	y = y % p 	//y < p |=> x + y < 2p
+	if x >= p - y: 			// => p < x + y < 2p => thuộc Z*p (chứa các số từ 1 tới p - 1)
+		return x - (p - y) 	// <=> x + y - p
+	else 
+		return x + y //x + y < p
+
+MulMod (trong hình)
+ExpMod (trong hình)
+Multiply and square (trong hình)
+
+---
+Nguyên tố p an toàn <=> p và (p - 1) / 2 nguyên tố
+Z*p = {1,...,p-1}, p prime, g generator 
 
 
-LƯU Ý ĐỒ ÁN 1:
-1. Số lớn (eg, 512 bit, 1024 bit, 2048 bit)
-2. Sinh ra 1 số nguyên tố lớn:
-+Sinh được 1 số lớn
-+Kiểm tra số nguyên tố (Miller-Robin)
-->Số p phải là số nguyên tố an toàn (<=> p prime và p-1/2 prime)
-3.Các phép toán modulo:
-AddMod (x,y,p) //compute (x+y)%p
-MultMod(x,y,p) //compute(x*y)%p
-ExpMod(x,y,p) //compute(x^y %p)
-4.Sinh khóa bí mật:
-+Sinh 1 số ngẫu nhiên a 
-+tính khóa bí mật k = g^a
 
-
-**NOTE: g=2 là được
+của thầy
+Sử dụng hàm flip làm hàm ngẫu nhiên 
+Hàm generate số 32,64... (trong cụm 4)
