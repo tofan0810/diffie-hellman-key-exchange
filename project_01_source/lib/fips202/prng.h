@@ -2,8 +2,13 @@
 #define PRNG_H
 #include "fips202.h"
 #include <stdlib.h>
+#ifdef _WIN32
+#include <windows.h>
+#include <bcrypt.h>
+#else
 #include <sys/random.h>
 #include <errno.h>
+#endif
 
 typedef struct
 {

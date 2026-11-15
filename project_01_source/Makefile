@@ -3,7 +3,7 @@ ROOT:=.
 endif
 
 CPP:=g++
-CPP_FLAGS:=-O3 -Wall -Wextra -Wpedantic -Wvla -Wredundant-decls 
+CPP_FLAGS:=-std=c++14 -O3 -Wall -Wextra -Wpedantic -Wvla -Wredundant-decls 
 
 SHA3_SRC:=$(ROOT)/lib/fips202/fips202.c
 SHA3_INCLUDE:=-I $(ROOT)/lib/fips202
@@ -38,6 +38,13 @@ prng: | folders
 
 run-prng: prng
 	./$(BIN)/prng
+
+dh: | folders
+	@echo -e "\n### Compiling dh\n"
+	$(CPP) $(CPP_FLAGS) $(SRC)/main.cpp $(SRC)/u512.cpp $(SRC)/dh.cpp $(PRNG_SRC) $(SHA3_SRC) -I $(SRC) $(LIB) -o $(BIN)/$@
+
+run-dh: dh
+	./$(BIN)/dh
 
 clean:
 	rm -rf ./bin
