@@ -1,4 +1,19 @@
 Yêu cầu:
+Các bạn sinh viên đăng ký nhóm tại đây: Đăng ký nhóm
+
+Nội dung đồ án: Xem file Lab01.pdf
+
+Tài liệu tham khảo: Các bạn có thể dụng thư viên trong file prng_sample.zip để tự xây dựng toán tử số lớn (uint512_t, uint1024_t).
+
+Mọi thắc mắc vui lòng gửi về email sau: dientran0901@gmail.com 
+
+Updated (7/11/2026): Tài liệu bổ sung pseudocode-modular-operation.pdf. Các bạn có thể sử dụng mã giả này để cài đặt thư viện Diffie-Hellman và báo cáo. 
+
+Lab01.pdf Lab01.pdf2 November 2026, 10:08 PM
+prng_sample.zip prng_sample.zip2 November 2026, 10:08 PM
+pseudocode-modular-operation.pdf pseudocode-modular-operation.pdf7 November 2026, 10:34 AM
+
+
 1. Số lớn (eg. 512bit, 1024bit, 2048bit)
 2. 
 	2.1. Sinh được một số lớn
