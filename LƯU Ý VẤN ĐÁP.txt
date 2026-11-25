@@ -1,0 +1,31 @@
+Chào các bạn,
+
+Mình thông tin về tổ chức Seminar Vấn Đáp Thực Hành Đồ Án 01:
+
+Thời gian: Sáng thứ 7, ngày 28 tháng 11, năm 2026.
+
+Lịch vấn đáp cho mỗi nhóm: GG Excel.
+9:35 : 9:45	Nhóm 04	24127252	Nguyễn Khánh Toàn	
+		24127260	Phạm Nguyễn Thanh Tùng	
+					
+
+Địa điểm: Link Discord.
+
+Lưu ý 1: Các bạn vào sảnh chờ discord trước 30p trước khi nhóm bắt đầu vấn đáp.
+
+Lưu ý 2: Sinh viên đổi tên theo cú pháp: [Nhóm X] - Họ và Tên
+
+Lưu ý 3: Yêu cầu sinh viên chuẩn bị sẵn source code bài nộp tải trực tiếp từ moodle và môi trường chạy code để demo.
+
+Lưu ý 4: Yêu cầu sinh viên quay 1 video demo ngắn (1-2 phút) chạy source code bắt đầu từ bước tải source code trực tiếp từ moodle.
+
+Sinh viên kiểm tra lại Lịch vấn đáp của nhóm mình và gửi thắc mắc (nếu có) trước 20h thứ 2, 23/11/2026.
+
+Q&A Vấn Đáp Lab 01: GG Excel. Các bạn có thể đặt câu hỏi ở trong Link, và mình sẽ trả lời:
+STT	Câu hỏi	Giảng Viên trả lời
+1	Trong quá trình vấn đáp, bao nhiêu thành viên trong nhóm tham gia?	Tất cả thành viên
+2	Về video demo, nếu code của nhóm em chạy hơn 1-2 phút thì có cần tua nhanh hay cắt bớt quá trình chạy trong video không ạ? (Có thể sẽ để phụ đề chú thích để giải thích việc tua nhanh/cắt).	Cả nhóm làm 1 video, tùy theo các bạn phân công. Các bạn ko cần làm phụ đề, vì các bạn sẽ giải thích trong quá trình vấn đáp (show video) luôn. 
+3	Dạ nhóm 12 có một bạn bị trùng lịch, thầy có thể cho nhóm em vấn đáp muộn sau 10h được không ạ. Nhóm 12 lớp CNTTHUC1 ạ	"Các bạn ghi rõ Tên nhóm và Lớp nào nhé! 
+Update: các bạn gửi mail cho mình nhé."
+4	Dạ nhóm 06 lớp 24CNTThuc2 có bạn phải tham gia tập huấn cả 2 ngày T7 (28/11) và CN (29/11) theo chương trình của khoa (bắt buộc tham gia và đã có thông báo lịch từ ngày 12/11) nên nhóm muốn xin dời lịch vấn đáp sang tối Thứ 6 (27/11) được không ạ	Các bạn gửi mail cho mình nhé dientran0901@gmail.com
+Contact: dientran0901@gmail.com
